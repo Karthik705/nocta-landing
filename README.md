@@ -1,6 +1,6 @@
 # Nocta: a direct-response landing page for a sleep-gummy brand
 
-> **Live demo:** _add your Vercel URL here_ (for example `https://nocta-landing.vercel.app`)
+> **Live demo:** [nocta-landing-seven.vercel.app](https://nocta-landing-seven.vercel.app)
 >
 > Nocta is a fictional brand created as a design concept by Karthik J. Reviews, ratings and press names on the page are sample content.
 
