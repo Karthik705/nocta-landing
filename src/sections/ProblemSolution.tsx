@@ -7,7 +7,7 @@ const PROBLEMS = [
 /** The busy-mind line becomes a calm line: the mechanism, drawn. */
 function MindLine() {
   return (
-    <svg viewBox="0 0 520 220" className="h-auto w-full" role="img" aria-label="A jagged line of racing thoughts that smooths into a slow, calm wave">
+    <svg viewBox="0 0 520 226" className="h-auto w-full" role="img" aria-label="A jagged line for a racing mind that smooths into a slow wave for winding down">
       <path
         d="M0 100 L20 26 L36 170 L52 40 L66 176 L84 18 L98 150 L114 44 L128 160 L144 60 L160 140 L178 72 L196 124 L214 84 L232 110 L250 96"
         fill="none"
@@ -24,11 +24,11 @@ function MindLine() {
         strokeLinecap="round"
       />
       <circle cx="250" cy="96" r="5" fill="#efd6a2" />
-      <text x="0" y="214" fill="#a3abc2" fontSize="13" fontFamily="Hanken Grotesk Variable, sans-serif">
-        11:40 pm, without Nocta
+      <text x="0" y="222" fill="#a3abc2" fontSize="19" fontFamily="Hanken Grotesk Variable, sans-serif">
+        A racing mind
       </text>
-      <text x="520" y="214" textAnchor="end" fill="#efd6a2" fontSize="13" fontFamily="Hanken Grotesk Variable, sans-serif">
-        30 minutes after two gummies
+      <text x="520" y="222" textAnchor="end" fill="#efd6a2" fontSize="19" fontFamily="Hanken Grotesk Variable, sans-serif">
+        Winding down
       </text>
     </svg>
   )
@@ -53,7 +53,7 @@ export function ProblemSolution() {
             </ul>
           </div>
 
-          <div className="panel flex flex-col justify-between gap-10 p-7 md:p-10">
+          <div className="panel flex flex-col justify-center gap-10 self-start p-7 md:p-10 lg:mt-3">
             <div>
               <h3 className="text-[clamp(1.75rem,1.4rem+1.4vw,2.5rem)]">
                 Nocta turns the volume down, so sleep can arrive.

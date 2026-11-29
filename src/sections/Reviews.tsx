@@ -57,10 +57,10 @@ export function Reviews() {
           </div>
         </div>
 
-        <ul className="mt-14 columns-1 gap-4 md:columns-2 lg:columns-3">
+        <ul className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {REVIEWS.map((r) => (
-            <li key={r.name} className="panel mb-4 break-inside-avoid p-6">
-              <figure>
+            <li key={r.name} className="panel flex p-6">
+              <figure className="flex flex-1 flex-col">
                 <div className="flex items-center justify-between gap-4">
                   <Stars score={r.score} />
                   <span className="sr-only">{r.score} out of 5 stars</span>
@@ -69,7 +69,7 @@ export function Reviews() {
                   <p className="font-display text-xl leading-snug">{r.title}</p>
                   <p className="mt-2 text-mist">{r.body}</p>
                 </blockquote>
-                <figcaption className="mt-5 flex items-center gap-3 text-sm">
+                <figcaption className="mt-auto flex items-center gap-3 pt-5 text-sm">
                   <span
                     aria-hidden="true"
                     className="grid size-9 place-items-center rounded-full bg-night-2 text-xs font-bold tracking-wide text-moon"

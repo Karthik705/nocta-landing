@@ -53,7 +53,7 @@ The brief: a fictional brand, Nocta, selling magnesium + L-theanine sleep gummie
 
 | Check | Result |
 |---|---|
-| Lighthouse, mobile | Performance 98 · Accessibility 100 · Best Practices 100 · SEO 100 |
+| Lighthouse, mobile | Performance 96–98 · Accessibility 100 · Best Practices 100 · SEO 100 |
 | Lighthouse, desktop | 100 · 100 · 100 · 100 |
 | Horizontal scroll at 375 / 768 / 1280 / 1440 px | None |
 | Console errors | None |
@@ -124,4 +124,13 @@ vercel --prod
 
 ## Screenshots
 
-Full-page captures are in [`screenshots/`](screenshots): desktop at 1440 px and mobile at 390 px, plus the cart drawer.
+All captures are in [`screenshots/`](screenshots) at 2x resolution:
+
+| File | What it shows |
+|---|---|
+| `desktop-1440.png` | Full page, desktop |
+| `desktop-1440-first-screen.png` | Desktop first screen |
+| `desktop-1440-cart.png` | Cart drawer open, desktop |
+| `mobile-390.png` | Full page, iPhone 13 |
+| `mobile-390-first-screen.png` | Mobile first screen |
+| `mobile-390-cart.png` | Cart drawer open, mobile |

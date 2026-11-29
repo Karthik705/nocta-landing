@@ -126,10 +126,3 @@ export const SunriseIcon = (p: P) => (
     <path d="M4 31h32M20 9v5M8.5 15.5l3 3M31.5 15.5l-3 3" opacity="0.45" />
   </svg>
 )
-export const NoHormoneIcon = (p: P) => (
-  <svg {...big(p)}>
-    <circle cx="20" cy="20" r="14" />
-    <path d="M10 30 30 10" opacity="0.45" />
-    <path d="M15 20h10M20 15v10" />
-  </svg>
-)

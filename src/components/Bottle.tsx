@@ -75,20 +75,34 @@ export function Bottle({ className, title }: { className?: string; title?: strin
   )
 }
 
-/** A single half-moon gummy. */
-export function Gummy({ className, tone = '#e9c98a' }: { className?: string; tone?: string }) {
+/** A half-moon gummy: matte, slightly translucent pectin with a dusting of sugar. */
+const SUGAR = [
+  [22, 14], [14, 24], [12, 36], [20, 46], [31, 52], [26, 30], [18, 18], [16, 42], [36, 54], [24, 22], [10, 30],
+]
+
+export function Gummy({ className, tone = '#c98a3e' }: { className?: string; tone?: string }) {
   const uid = useId().replace(/:/g, '')
+  const shape = 'M30 6 a24 24 0 1 0 22 33 a19 19 0 1 1 -22 -33 z'
   return (
     <svg viewBox="0 0 60 60" className={className} aria-hidden="true">
       <defs>
-        <radialGradient id={`g-${uid}`} cx="0.35" cy="0.3" r="0.8">
-          <stop offset="0" stopColor="#fff6dc" />
-          <stop offset="0.45" stopColor={tone} />
-          <stop offset="1" stopColor="#a8752e" />
+        <radialGradient id={`g-${uid}`} cx="0.3" cy="0.55" r="0.75">
+          <stop offset="0" stopColor="#f0c27c" />
+          <stop offset="0.55" stopColor={tone} />
+          <stop offset="1" stopColor="#8a4f1c" />
         </radialGradient>
+        <clipPath id={`c-${uid}`}>
+          <path d={shape} />
+        </clipPath>
       </defs>
-      <path d="M30 6 a24 24 0 1 0 22 33 a19 19 0 1 1 -22 -33 z" fill={`url(#g-${uid})`} />
-      <path d="M19 16 q-6 7 -5 15" stroke="#fff" strokeOpacity="0.55" strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <path d={shape} fill={`url(#g-${uid})`} />
+      {/* light passing through the thin inner edge */}
+      <path d="M33 10 a19 19 0 0 0 17 28" fill="none" stroke="#f6d49a" strokeOpacity="0.35" strokeWidth="2.5" clipPath={`url(#c-${uid})`} />
+      <g fill="#fff4e0" clipPath={`url(#c-${uid})`}>
+        {SUGAR.map(([x, y], i) => (
+          <rect key={i} x={x} y={y} width="1.4" height="1.4" rx="0.3" opacity={0.45 + (i % 3) * 0.15} transform={`rotate(${i * 37} ${x} ${y})`} />
+        ))}
+      </g>
     </svg>
   )
 }

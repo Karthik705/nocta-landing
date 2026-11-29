@@ -33,7 +33,7 @@ export function Pricing() {
                     {b.badge}
                   </span>
                 )}
-                <div aria-hidden="true" className="flex h-40 items-end gap-1.5">
+                <div aria-hidden="true" className="flex h-40 items-end justify-center gap-1.5">
                   {Array.from({ length: Math.min(b.bottles, 6) }, (_, i) => (
                     <Bottle key={i} className="h-auto min-w-0 max-w-[4.6rem] flex-1" />
                   ))}

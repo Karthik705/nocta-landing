@@ -1,5 +1,5 @@
 import { m } from 'framer-motion'
-import { Bottle, Gummy } from './Bottle'
+import { Bottle } from './Bottle'
 
 /**
  * The bundle picture. Six bottle slots exist at all times; the chosen bundle
@@ -40,7 +40,7 @@ const spring = { type: 'spring' as const, duration: 0.7, bounce: 0.12 }
 export function BottleStage({ bottles, label, square = false }: { bottles: number; label: string; square?: boolean }) {
   const layout = LAYOUTS[bottles] ?? LAYOUTS[1]
   return (
-    <div role="img" aria-label={label} className={`relative aspect-[5/4] w-full select-none ${square ? 'lg:aspect-square' : ''}`}>
+    <div role="img" aria-label={label} className={`relative aspect-[5/4] w-full select-none ${square ? 'lg:aspect-[4/5]' : ''}`}>
       {/* moon */}
       <div
         aria-hidden="true"
@@ -50,17 +50,18 @@ export function BottleStage({ bottles, label, square = false }: { bottles: numbe
           opacity: 0.9,
         }}
       />
-      {/* horizon shelf */}
+      {/* the shelf the bottles stand on: a hairline horizon and a soft contact shadow */}
+      <div aria-hidden="true" className="absolute inset-x-0 bottom-[10%] h-px bg-gradient-to-r from-transparent via-moon/35 to-transparent" />
       <div
         aria-hidden="true"
-        className="absolute inset-x-[6%] bottom-[7%] h-[14%] rounded-[50%]"
-        style={{ background: 'radial-gradient(closest-side, rgb(5 8 18 / 0.85), transparent)' }}
+        className="absolute inset-x-[12%] bottom-[7.5%] h-[6%] rounded-[50%]"
+        style={{ background: 'radial-gradient(closest-side, rgb(2 4 10 / 0.9), transparent)' }}
       />
       {layout.map((slot, i) => (
         <m.div
           key={i}
           aria-hidden="true"
-          className="absolute bottom-[10%] left-1/2 -ml-[15%] w-[30%]"
+          className="absolute bottom-[10%] left-1/2 -ml-[17%] w-[34%]"
           style={{ zIndex: slot.z, originY: 1 }}
           initial={false}
           animate={{ x: `${slot.x * 3.3}%`, y: `${slot.y}%`, scale: slot.s, opacity: slot.o }}
@@ -69,9 +70,6 @@ export function BottleStage({ bottles, label, square = false }: { bottles: numbe
           <Bottle className="block w-full drop-shadow-[0_24px_30px_rgb(0_0_0/0.45)]" />
         </m.div>
       ))}
-      <Gummy className="absolute bottom-[5%] left-[8%] z-10 w-[9%] rotate-[-18deg]" />
-      <Gummy className="absolute bottom-[3%] left-[17%] z-10 w-[7%] rotate-[24deg]" tone="#e2bd78" />
-      <Gummy className="absolute bottom-[4%] right-[9%] z-10 w-[8%] rotate-[140deg]" />
     </div>
   )
 }

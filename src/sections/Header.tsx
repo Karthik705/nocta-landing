@@ -14,8 +14,8 @@ export function Header() {
   const { count, openCart } = useCart()
   return (
     <header className="sticky top-0 z-40">
-      <p className="bg-moon py-2 text-center text-sm font-semibold text-ink">
-        Free shipping on orders over $50
+      <p className="border-b border-line bg-night py-2 text-center text-sm text-mist">
+        Free shipping on orders over <span className="font-semibold text-paper">$50</span>
       </p>
       <div className="border-b border-line bg-ink/85 backdrop-blur-md">
         <nav aria-label="Main" className="wrap flex h-16 items-center justify-between gap-6">

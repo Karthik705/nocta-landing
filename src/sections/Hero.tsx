@@ -30,7 +30,7 @@ export function Hero() {
           <m.h1 id="hero-title" {...enter(0)} className="text-[clamp(2.9rem,2rem+3.4vw,4.6rem)]">
             Fall asleep,
             <br />
-            <span className="text-moon">not apart.</span>
+            not apart.
           </m.h1>
           <m.p {...enter(0.06)} className="mt-4 max-w-[34rem] text-lg text-mist">
             Two magnesium and L‑theanine gummies, thirty minutes before bed. Your mind slows down, sleep comes
@@ -40,7 +40,7 @@ export function Hero() {
 
         <m.div
           {...enter(0.15)}
-          className="mx-auto w-full max-w-[22rem] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:max-w-none lg:self-center"
+          className="mx-auto w-full max-w-[15rem] sm:max-w-[22rem] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:max-w-none lg:self-center"
         >
           <BottleStage square bottles={bundle.bottles} label={`${bundle.label} of Nocta sleep gummies under a low moon`} />
         </m.div>
