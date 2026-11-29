@@ -49,7 +49,7 @@ export function Signup() {
           aria-invalid={error ? true : undefined}
           aria-describedby={error ? `${id}-err` : undefined}
           className={`min-h-[3.25rem] flex-1 rounded-[var(--radius-ctl)] border bg-night px-4 text-base text-paper placeholder:text-mist/80 focus:outline-none focus-visible:border-moon ${
-            error ? 'border-[#f0a08a]' : 'border-line'
+            error ? 'border-error' : 'border-line'
           }`}
         />
         <button type="submit" className="btn btn-primary">
@@ -57,7 +57,7 @@ export function Signup() {
         </button>
       </div>
       {error && (
-        <p id={`${id}-err`} role="alert" className="mt-2 text-sm text-[#f4b4a2]">
+        <p id={`${id}-err`} role="alert" className="mt-2 text-sm text-error">
           {error}
         </p>
       )}

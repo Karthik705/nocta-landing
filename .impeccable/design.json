@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T06:05:56+00:00",
+  "title": "Design System: Nocta",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Bedroom Ink",
+        "canonical": "oklch(17.2% 0.032 268.9)",
+        "tonalRamp": [
+          "#080b12",
+          "#21252f",
+          "#3d424f",
+          "#5a6172",
+          "#7a8296",
+          "#9ea5b7",
+          "#c3c9d9",
+          "#e9eefc"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Midnight Panel",
+        "canonical": "oklch(22.4% 0.051 267.3)",
+        "tonalRamp": [
+          "#070b15",
+          "#1e2534",
+          "#394256",
+          "#56617b",
+          "#7582a1",
+          "#99a5c1",
+          "#bec9e2",
+          "#e6eeff"
+        ]
+      },
+      "night-2": {
+        "role": "neutral",
+        "displayName": "Deep Navy",
+        "canonical": "oklch(27.0% 0.074 269.2)",
+        "tonalRamp": [
+          "#060a1a",
+          "#1c243b",
+          "#36415f",
+          "#526086",
+          "#7081af",
+          "#95a4ce",
+          "#bbc8ed",
+          "#e2eeff"
+        ]
+      },
+      "moon": {
+        "role": "primary",
+        "displayName": "Moonlight",
+        "canonical": "oklch(88.4% 0.073 85.2)",
+        "tonalRamp": [
+          "#120a00",
+          "#2f2308",
+          "#4f401e",
+          "#725f35",
+          "#967f4e",
+          "#b7a378",
+          "#d9c7a3",
+          "#fcedce"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(94.4% 0.014 84.6)",
+        "tonalRamp": [
+          "#0c0b08",
+          "#272520",
+          "#45423c",
+          "#646159",
+          "#868279",
+          "#a9a59d",
+          "#ccc9c2",
+          "#f1eee8"
+        ]
+      },
+      "mist": {
+        "role": "neutral",
+        "displayName": "Mist",
+        "canonical": "oklch(74.2% 0.034 270.3)",
+        "tonalRamp": [
+          "#090b12",
+          "#21252f",
+          "#3d4250",
+          "#5a6173",
+          "#7a8297",
+          "#9ea5b8",
+          "#c3c9da",
+          "#e9eefd"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgb(239 214 162 / 0.14)",
+        "tonalRamp": [
+          "#120a00",
+          "#2f2308",
+          "#4f401e",
+          "#725f35",
+          "#967f4e",
+          "#b7a378",
+          "#d9c7a3",
+          "#fcedce"
+        ],
+        "note": "Moonlight at 14% alpha; ramp shown at full strength."
+      },
+      "amber-glass": {
+        "role": "tertiary",
+        "displayName": "Amber Glass",
+        "canonical": "oklch(62.0% 0.121 62.8)",
+        "tonalRamp": [
+          "#1b0400",
+          "#3d1b00",
+          "#633500",
+          "#8b520f",
+          "#b47028",
+          "#d3965d",
+          "#f3bd8d",
+          "#ffe5bd"
+        ],
+        "note": "Illustration only (bottle glass mid-tone); never UI."
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero h1 only, single paper colour."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2s (.h2)."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Prices, doses, rating score and timeline times in moonlight; sizes 1.875rem to 4.5rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card titles, h3s, FAQ questions, bundle labels."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running copy."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Mist sentence under a section heading, max 36rem."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Meta lines, trust captions, announcement bar, footer column titles."
+      }
+    },
+    "shadows": [
+      {
+        "name": "bottle-drop",
+        "value": "drop-shadow(0 24px 30px rgb(0 0 0 / 0.45))",
+        "purpose": "Under drawn bottles on the hero stage."
+      },
+      {
+        "name": "gummy-drop",
+        "value": "drop-shadow(0 18px 22px rgb(0 0 0 / 0.5))",
+        "purpose": "Under drawn gummies."
+      },
+      {
+        "name": "contact-shadow",
+        "value": "radial-gradient(closest-side, rgb(2 4 10 / 0.9), transparent)",
+        "purpose": "Flat ellipse where bottles meet the shelf hairline."
+      },
+      {
+        "name": "drawer-edge",
+        "value": "-24px 0 60px rgb(0 0 0 / 0.45)",
+        "purpose": "Cart drawer leading edge, over a rgb(3 5 12 / 0.7) scrim."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Default ease: hero entrance, button press, link draw, sticky bar, FAQ, radio dot."
+      },
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+        "purpose": "iOS-like ease for the cart drawer slide (0.42s)."
+      },
+      {
+        "name": "hero-entrance",
+        "value": "opacity 0→1, y 14px→0, 0.6s ease-out, delays 0 / 0.06 / 0.12 / 0.15s",
+        "purpose": "Hero only; there are no scroll-triggered reveals."
+      },
+      {
+        "name": "bundle-redeal",
+        "value": "spring duration 0.7s, bounce 0.12, 40ms stagger",
+        "purpose": "Bottle stage re-arrangement on bundle change; interruptible."
+      },
+      {
+        "name": "press",
+        "value": "scale(0.97), 160ms ease-out",
+        "purpose": "Button active state (icon buttons 0.95)."
+      },
+      {
+        "name": "sticky-bar",
+        "value": "y 100%→0, 0.32s ease-out",
+        "purpose": "Phone-only Add to cart bar."
+      },
+      {
+        "name": "disclosure",
+        "value": "height and opacity, 0.28s ease-out; chevron rotate 300ms",
+        "purpose": "FAQ accordion."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "MotionConfig reducedMotion=user; CSS durations 0.01ms",
+        "purpose": "Transforms drop out; drawer and sticky bar fade instead of slide."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The only filled button: every Add to cart, Check out and signup submit.",
+      "html": "<button class=\"ds-btn-primary\">Add 3 bottles to cart · $87</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;min-height:3.25rem;padding:0 1.6rem;border-radius:12px;font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);font-weight:600;font-size:1rem;letter-spacing:0.005em;cursor:pointer;transition:transform 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),background-color 200ms ease,border-color 200ms ease,color 200ms ease;border:none;background:var(--color-moon, #efd6a2);color:var(--color-ink, #0a0f1e);} .ds-btn-primary:hover{background:#f6e3b8;} .ds-btn-primary:focus-visible{outline:2px solid var(--color-moon, #efd6a2);outline-offset:3px;} .ds-btn-primary:active{transform:scale(0.97);}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Outlined secondary path: Compare bundles, Keep browsing, non-featured pricing cards.",
+      "html": "<button class=\"ds-btn-quiet\">Compare bundles</button>",
+      "css": ".ds-btn-quiet{display:inline-flex;align-items:center;justify-content:center;gap:0.6rem;min-height:3.25rem;padding:0 1.6rem;border-radius:12px;font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);font-weight:600;font-size:1rem;letter-spacing:0.005em;cursor:pointer;transition:transform 160ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),background-color 200ms ease,border-color 200ms ease,color 200ms ease;background:transparent;border:1px solid rgb(239 214 162 / 0.35);color:var(--color-paper, #f1ece2);} .ds-btn-quiet:hover{border-color:var(--color-moon, #efd6a2);color:var(--color-moon, #efd6a2);} .ds-btn-quiet:focus-visible{outline:2px solid var(--color-moon, #efd6a2);outline-offset:3px;} .ds-btn-quiet:active{transform:scale(0.97);}"
+    },
+    {
+      "name": "Bundle Option",
+      "kind": "custom",
+      "refersTo": "bundle-option",
+      "description": "Signature radio card in the bundle selector; selected state takes moonlight border, night-2 fill and a scaling dot.",
+      "html": "<div class=\"ds-bundle\"><label class=\"ds-bundle-opt\"><span class=\"ds-radio\"><span></span></span><span class=\"ds-bundle-main\"><b>1 bottle</b><span class=\"ds-bundle-meta\">30 nights · $34 a bottle</span></span><span class=\"ds-bundle-price\"><b>$34</b></span></label><label class=\"ds-bundle-opt is-on\"><span class=\"ds-radio\"><span></span></span><span class=\"ds-bundle-main\"><b>3 bottles</b> <span class=\"ds-badge\">Most popular</span><span class=\"ds-bundle-meta\">90 nights · $29 a bottle</span></span><span class=\"ds-bundle-price\"><b>$87</b><span class=\"ds-save\">Save $15</span></span></label></div>",
+      "css": ".ds-bundle{display:grid;gap:0.5rem;font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);color:var(--color-paper, #f1ece2);} .ds-bundle-opt{display:flex;align-items:center;gap:1rem;padding:0.75rem 1rem;border:1px solid var(--color-line, rgb(239 214 162 / 0.14));border-radius:12px;background:rgb(17 26 51 / 0.6);cursor:pointer;transition:border-color 200ms,background-color 200ms;} .ds-bundle-opt:hover{border-color:rgb(239 214 162 / 0.4);} .ds-bundle-opt.is-on{border-color:var(--color-moon, #efd6a2);background:rgb(24 35 74 / 0.7);} .ds-radio{display:grid;place-items:center;width:1.25rem;height:1.25rem;border-radius:50%;border:1px solid rgb(163 171 194 / 0.5);flex-shrink:0;} .ds-radio span{width:0.625rem;height:0.625rem;border-radius:50%;background:var(--color-moon, #efd6a2);transform:scale(0);transition:transform 200ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));} .is-on .ds-radio{border-color:var(--color-moon, #efd6a2);} .is-on .ds-radio span{transform:scale(1);} .ds-bundle-main{flex:1;display:flex;flex-wrap:wrap;align-items:center;gap:0.25rem 0.625rem;} .ds-bundle-main b,.ds-bundle-price b{font-weight:600;} .ds-bundle-meta{width:100%;font-size:0.875rem;color:var(--color-mist, #a3abc2);} .ds-bundle-price{text-align:right;font-variant-numeric:tabular-nums;display:grid;} .ds-save{font-size:0.875rem;color:var(--color-moon, #efd6a2);} .ds-badge{border-radius:9999px;background:rgb(239 214 162 / 0.15);color:var(--color-moon, #efd6a2);padding:0.125rem 0.5rem;font-size:0.75rem;font-weight:600;}"
+    },
+    {
+      "name": "Badge",
+      "kind": "chip",
+      "refersTo": "badge",
+      "description": "Pill badge for bundle labels; inverts to moonlight fill on the featured pricing card.",
+      "html": "<span class=\"ds-chip\">Best value</span> <span class=\"ds-chip ds-chip-featured\">Most popular</span>",
+      "css": ".ds-chip{display:inline-block;border-radius:9999px;background:rgb(239 214 162 / 0.15);color:var(--color-moon, #efd6a2);padding:0.25rem 0.625rem;font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);font-size:0.75rem;font-weight:600;} .ds-chip-featured{background:var(--color-moon, #efd6a2);color:var(--color-ink, #0a0f1e);}"
+    },
+    {
+      "name": "Panel Card",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Night panel with hairline and 20px radius; used for ingredients, reviews and feature panels.",
+      "html": "<article class=\"ds-panel\"><p class=\"ds-dose\">200<span>mg</span></p><h3>L‑theanine</h3><p>The amino acid that gives green tea its mellow edge, in a full 200 mg dose.</p></article>",
+      "css": ".ds-panel{background:var(--color-night, #111a33);border:1px solid var(--color-line, rgb(239 214 162 / 0.14));border-radius:20px;padding:1.5rem;color:var(--color-paper, #f1ece2);font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);max-width:18rem;transition:border-color 200ms;} .ds-panel:hover{border-color:rgb(239 214 162 / 0.4);} .ds-dose{margin:0;font-family:var(--font-display, Gloock, 'Iowan Old Style', Georgia, serif);font-size:3.25rem;line-height:1;color:var(--color-moon, #efd6a2);font-variant-numeric:tabular-nums;} .ds-dose span{margin-left:0.25rem;font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);font-size:1.125rem;color:var(--color-mist, #a3abc2);} .ds-panel h3{margin:1.5rem 0 0;font-size:1.125rem;font-weight:600;} .ds-panel p:last-child{margin:0.5rem 0 0;font-size:0.95rem;color:var(--color-mist, #a3abc2);}"
+    },
+    {
+      "name": "Email Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Night field with hairline, moonlight caret and moonlight focus border; coral error state.",
+      "html": "<label class=\"ds-field\"><span>Email address</span><input class=\"ds-input\" type=\"email\" placeholder=\"you@example.com\"></label>",
+      "css": ".ds-field{display:grid;gap:0.5rem;font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);color:var(--color-paper, #f1ece2);max-width:22rem;} .ds-field span{font-size:0.875rem;font-weight:600;} .ds-input{min-height:3.25rem;padding:0 1rem;border-radius:12px;border:1px solid var(--color-line, rgb(239 214 162 / 0.14));background:var(--color-night, #111a33);color:var(--color-paper, #f1ece2);font:inherit;font-size:1rem;caret-color:var(--color-moon, #efd6a2);} .ds-input::placeholder{color:rgb(163 171 194 / 0.8);} .ds-input:focus{outline:none;} .ds-input:focus-visible{border-color:var(--color-moon, #efd6a2);} .ds-input[aria-invalid=true]{border-color:var(--color-error, #f4b4a2);}"
+    },
+    {
+      "name": "Header",
+      "kind": "nav",
+      "refersTo": "announcement-bar",
+      "description": "Night announcement bar over an ink nav with serif wordmark, drawn-underline links and a round cart button.",
+      "html": "<header class=\"ds-head\"><p class=\"ds-announce\">Free shipping on orders over <b>$50</b></p><nav class=\"ds-nav\"><span class=\"ds-logo\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\"><path d=\"M14 3a9 9 0 1 0 7 13A7.5 7.5 0 1 1 14 3Z\" fill=\"currentColor\"/></svg><span>Nocta</span></span><span class=\"ds-links\"><a href=\"#\">Ingredients</a><a href=\"#\">Reviews</a><a href=\"#\">FAQ</a></span><button class=\"ds-cart\" aria-label=\"Open cart\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 8h14l-1 12H6L5 8Z\"/><path d=\"M9 8V6a3 3 0 0 1 6 0v2\"/></svg></button></nav></header>",
+      "css": ".ds-head{font-family:var(--font-sans, 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif);} .ds-announce{margin:0;background:var(--color-night, #111a33);border-bottom:1px solid var(--color-line, rgb(239 214 162 / 0.14));padding:0.5rem 0;text-align:center;font-size:0.875rem;color:var(--color-mist, #a3abc2);} .ds-announce b{color:var(--color-paper, #f1ece2);font-weight:600;} .ds-nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:4rem;padding:0 1.25rem;background:rgb(10 15 30 / 0.85);border-bottom:1px solid var(--color-line, rgb(239 214 162 / 0.14));backdrop-filter:blur(12px);} .ds-logo{display:inline-flex;align-items:center;gap:0.5rem;color:var(--color-paper, #f1ece2);} .ds-logo svg{color:var(--color-moon, #efd6a2);} .ds-logo span{font-family:var(--font-display, Gloock, 'Iowan Old Style', Georgia, serif);font-size:1.45rem;letter-spacing:0.06em;line-height:1;} .ds-links{display:flex;gap:2rem;font-size:0.95rem;} .ds-links a{color:var(--color-mist, #a3abc2);text-decoration:none;padding:0.5rem 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size 260ms var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),color 200ms;} .ds-links a:hover{background-size:100% 1px;color:var(--color-paper, #f1ece2);} .ds-links a:focus-visible,.ds-cart:focus-visible{outline:2px solid var(--color-moon, #efd6a2);outline-offset:3px;border-radius:6px;} .ds-cart{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;border:none;background:transparent;color:var(--color-paper, #f1ece2);cursor:pointer;transition:background-color 200ms;} .ds-cart:hover{background:var(--color-night-2, #18234a);} .ds-cart:active{transform:scale(0.95);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "One Lamp Left On",
+    "overview": "The whole system behaves like a bedroom at the hour the product is for: the room is ink-dark, everything in it is a slightly lighter shade of the same night, and there is exactly one warm source. That source is moonlight, and it lands only where a decision is made or a number matters: the primary button, the price, a dose, a selected bundle, a small icon stroke. Everything else is paper-white type, mist-grey support text and hairlines drawn in moonlight at very low strength.\n\nDensity is calm and long-form. Sections breathe on generous vertical padding, headings are set large in a high-contrast serif, and body copy stays in a plain grotesk at comfortable reading size. Depth comes from stepping between three tones of navy rather than from shadows; the only real shadows belong to drawn objects (bottles, gummies) and to the cart drawer that slides over the page.\n\nThe world is drawn, not photographed: an amber-glass bottle with a paper label, matte translucent gummies dusted with sugar, a low moon disc, a hairline shelf and a still, sparse star field. Motion is reserved for moments of choice and arrival, never for scroll decoration.",
+    "keyCharacteristics": [
+      "Ink ground, three-step navy tonal layering, one warm accent.",
+      "Gloock serif for headlines and key numerals; Hanken Grotesk for everything a reader acts on.",
+      "Hairline borders in moonlight at 14% alpha instead of shadows.",
+      "Two radii only: 12px for controls, 20px for cards.",
+      "Drawn SVG product world: bottle, gummy, moon disc, star field.",
+      "Motion only on entrance, choice, drawer and disclosure; all of it honours reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The One Lamp Rule",
+        "body": "Moonlight marks a decision or a number and nothing else. If an element is neither something to press, something chosen, a price, a dose or a small icon stroke, it is paper or mist.",
+        "section": "colors"
+      },
+      {
+        "name": "The Same Night Rule",
+        "body": "Surfaces are ink, night or night-2 (or night laid over ink at partial alpha). No other background hue enters the page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Holds the Night Rule",
+        "body": "Gloock is for headlines and for numbers that sell (prices, doses, the rating, the times of night). Every other heading level, including h3s inside cards, is Hanken semibold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Price Rule",
+        "body": "Every price, quantity and percentage uses tabular figures so values do not jitter when a bundle changes.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "Interface surfaces never cast shadows; a card is raised by moving one step lighter in the navy ramp and by its hairline, nothing else.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep moonlight to the primary button, prices, key numerals, selection states, focus and small icon strokes.",
+      "Do build depth by stepping ink → night → night-2 and outlining with the 14% moonlight hairline.",
+      "Do set headlines and selling numerals in Gloock 400 and every other heading in Hanken 600.",
+      "Do use tabular figures on every price, quantity and percentage.",
+      "Do draw product imagery in SVG within the established family: amber glass, paper label, navy cap, matte sugared gummies, a low moon.",
+      "Do confine motion to the hero entrance (0.6s fade-up, small stagger), choice (bundle re-deal springs), overlays (drawer, sticky bar) and disclosure (FAQ), and degrade each to an opacity change or nothing under reduced motion.",
+      "Do keep every touch target at least 44px."
+    ],
+    "donts": [
+      "Don't fill large areas or body text with moonlight, and don't split the h1 into two colours.",
+      "Don't add box-shadows or glows to cards, buttons or panels.",
+      "Don't add scroll-triggered reveal animations.",
+      "Don't introduce a second accent hue, or any background outside the navy ramp.",
+      "Don't use gradients on text; gradients belong only inside drawn objects (moon disc, glass, label, gummy) and the shelf hairline.",
+      "Don't use radii other than 12px, 20px and full pills.",
+      "Don't put a small label or eyebrow above a section heading; the heading stands alone."
+    ]
+  }
+}

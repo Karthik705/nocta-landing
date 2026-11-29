@@ -5,11 +5,10 @@
   --color-night: #111a33;
   --color-night-2: #18234a;
   --color-moon: #efd6a2;
-  --color-moon-deep: #d9b56e;
+  --color-error: #f4b4a2;
   --color-paper: #f1ece2;
   --color-mist: #a3abc2;
   --color-line: rgb(239 214 162 / 0.14);
-  --color-amber: #b9742c;
 
   --font-display: 'Gloock', 'Iowan Old Style', Georgia, serif;
   --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;

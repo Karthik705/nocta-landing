@@ -221,7 +221,7 @@ Calm and decisive: one filled voice, one outlined voice.
 ### Inputs / Fields
 - **Style:** night fill, hairline border, 12px radius, 3.25rem tall, paper text, mist placeholder, moonlight caret. Visible sans label above.
 - **Focus:** border turns moonlight.
-- **Error:** border and message switch to a soft coral; the success state is a night panel with a moonlight-tinted border and a moonlight check.
+- **Error:** border and message switch to the soft coral `--color-error` (#f4b4a2); the success state is a night panel with a moonlight-tinted border and a moonlight check.
 
 ### Navigation
 - **Announcement bar:** night band with mist text and one paper-weighted figure, hairline below.
