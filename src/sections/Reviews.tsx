@@ -3,12 +3,12 @@ import { Stars } from '../components/Icons'
 
 /* Sample reviews written for the concept; the footer says so. */
 const REVIEWS = [
-  { name: 'Maya R.', score: 5, title: 'My brain finally shuts up', body: 'I used to lie there replaying every meeting. Now I take two, read a few pages, and I’m gone.' },
-  { name: 'Daniel K.', score: 5, title: 'No more melatonin hangover', body: 'Melatonin left me foggy until noon. With Nocta I wake up and actually feel like getting up.' },
-  { name: 'Priya S.', score: 4, title: 'Gentle, which is the point', body: 'It doesn’t knock me out. It just makes it easier to stop fighting sleep. Wish the bottle were bigger.' },
-  { name: 'Tom W.', score: 5, title: 'Night-shift approved', body: 'I sleep at odd hours. These help me wind down at 9 am the same as at 11 pm.' },
-  { name: 'Lena M.', score: 5, title: 'Tastes like a treat', body: 'Honey and chamomile, not medicine. My partner keeps stealing them, so we went with the 6-pack.' },
-  { name: 'Chris O.', score: 5, title: 'Calmer evenings overall', body: 'Took about a week to notice, but my evenings feel slower now. I’m on my third bottle.' },
+  { name: 'Bea R.', score: 5, title: 'My brain finally shuts up', body: 'I used to lie there replaying every meeting. Now I take two, read a few pages, and I’m gone.' },
+  { name: 'Marek K.', score: 5, title: 'No more melatonin hangover', body: 'Melatonin left me foggy until noon. With Nocta I wake up and actually feel like getting up.' },
+  { name: 'Ruth A.', score: 4, title: 'Gentle, which is the point', body: 'It doesn’t knock me out. It just makes it easier to stop fighting sleep. Wish the bottle were bigger.' },
+  { name: 'Femi W.', score: 5, title: 'Night-shift approved', body: 'I sleep at odd hours. These help me wind down at 9 am the same as at 11 pm.' },
+  { name: 'Hana M.', score: 5, title: 'Tastes like a treat', body: 'Honey and chamomile, not medicine. My partner keeps stealing them, so we went with the 6-pack.' },
+  { name: 'Glenn O.', score: 5, title: 'Calmer evenings overall', body: 'Took about a week to notice, but my evenings feel slower now. I’m on my third bottle.' },
 ]
 
 const DISTRIBUTION = [

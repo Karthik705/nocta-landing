@@ -10,7 +10,7 @@ export function Pricing() {
     <section id="pricing" aria-labelledby="pricing-title" className="section">
       <div className="wrap">
         <h2 id="pricing-title" className="h2 max-w-[38rem]">
-          Pick your supply. Stock up and save.
+          Pick a supply and save up to $54.
         </h2>
 
         <ul className="mt-12 grid gap-4 lg:grid-cols-3">

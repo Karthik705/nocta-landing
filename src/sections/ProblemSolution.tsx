@@ -1,7 +1,7 @@
 const PROBLEMS = [
-  { title: 'Your body is tired. Your mind is not.', body: 'The day replays the second the lights go off. Tomorrow’s list starts writing itself.' },
+  { title: 'Your body is tired but your head keeps going.', body: 'The day replays the second the lights go off. Tomorrow’s list starts writing itself.' },
   { title: 'Screens keep you switched on.', body: 'Late scrolling keeps your brain in daytime mode long after you put the phone down.' },
-  { title: 'Melatonin can leave a hangover.', body: 'Many people wake groggy after a hormone dose that was meant for jet lag, not every night.' },
+  { title: 'Melatonin can leave a hangover.', body: 'Many people wake groggy after melatonin, a hormone dose designed for jet lag.' },
 ]
 
 /** The busy-mind line becomes a calm line: the mechanism, drawn. */
@@ -59,8 +59,8 @@ export function ProblemSolution() {
                 Nocta turns the volume down, so sleep can arrive.
               </h3>
               <p className="mt-4 text-mist">
-                Magnesium helps your muscles and nervous system relax. L‑theanine, the calm compound in green tea,
-                supports the slower brain waves of a quiet mind. Together they help you wind down, not knock you out.
+                Magnesium helps your muscles and nervous system relax. L‑theanine, the amino acid found in green tea,
+                is linked to the alpha brain waves of a relaxed mind. Together they help you wind down so sleep can take over.
               </p>
             </div>
             <MindLine />

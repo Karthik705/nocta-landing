@@ -5,7 +5,7 @@ import { ChevronIcon } from '../components/Icons'
 const FAQS = [
   {
     q: 'Will Nocta make me groggy in the morning?',
-    a: 'Nocta has no melatonin and no sedating antihistamines. Magnesium and L‑theanine help you relax rather than knocking you out, so there is nothing to sleep off.',
+    a: 'Nocta has no melatonin and no sedating antihistamines. Magnesium and L‑theanine help you relax, so there is nothing to sleep off.',
   },
   {
     q: 'How long does it take to work?',
@@ -21,7 +21,7 @@ const FAQS = [
   },
   {
     q: 'Is it vegan?',
-    a: 'Yes. Nocta uses a fruit pectin base instead of gelatin, with natural flavors and colors. It is also gluten-free.',
+    a: 'Yes. Nocta uses a fruit pectin base with natural flavors and colors. It is also gluten-free.',
   },
   {
     q: 'What if it doesn’t work for me?',

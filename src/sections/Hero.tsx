@@ -25,7 +25,7 @@ export function Hero() {
   return (
     <section id="top" aria-labelledby="hero-title" className="relative overflow-hidden">
       <StarField className="absolute inset-0 h-full w-full" />
-      <div className="wrap relative grid gap-x-14 gap-y-8 pb-16 pt-8 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-y-6 lg:pb-20 lg:pt-8">
+      <div className="wrap relative grid gap-x-14 gap-y-6 pb-16 pt-6 lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:gap-y-6 lg:pb-20 lg:pt-8">
         <div className="lg:col-start-1 lg:self-end">
           <m.h1 id="hero-title" {...enter(0)} className="text-[clamp(2.9rem,2rem+3.4vw,4.6rem)]">
             Fall asleep,
@@ -34,13 +34,13 @@ export function Hero() {
           </m.h1>
           <m.p {...enter(0.06)} className="mt-4 max-w-[34rem] text-lg text-mist">
             Two magnesium and L‑theanine gummies, thirty minutes before bed. Your mind slows down, sleep comes
-            sooner, and you wake without the melatonin fog.
+            sooner, and mornings start clear.
           </m.p>
         </div>
 
         <m.div
           {...enter(0.15)}
-          className="mx-auto w-full max-w-[28rem] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:max-w-none lg:self-center"
+          className="mx-auto w-full max-w-[22rem] lg:col-start-2 lg:row-span-2 lg:row-start-1 lg:max-w-none lg:self-center"
         >
           <BottleStage square bottles={bundle.bottles} label={`${bundle.label} of Nocta sleep gummies under a low moon`} />
         </m.div>

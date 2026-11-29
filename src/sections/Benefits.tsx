@@ -2,9 +2,9 @@ import { DriftIcon, NoHormoneIcon, QuietMindIcon, SunriseIcon } from '../compone
 import { Gummy } from '../components/Bottle'
 
 const BENEFITS = [
-  { icon: QuietMindIcon, title: 'A quieter mind at bedtime', body: 'L‑theanine takes the edge off the thought loop, so you stop rehearsing tomorrow.' },
-  { icon: DriftIcon, title: 'Drift off sooner', body: 'Relaxed muscles and a calm head make it easier to fall asleep and stay there.' },
-  { icon: SunriseIcon, title: 'Wake up clear', body: 'No hormone dose to wear off. Mornings start with your head, not a haze.' },
+  { icon: QuietMindIcon, title: 'Fewer racing thoughts at bedtime', body: 'L‑theanine takes the edge off the thought loop, so you stop rehearsing tomorrow.' },
+  { icon: DriftIcon, title: 'Drift off sooner', body: 'Relaxed muscles and a slower head make it easier to fall asleep and stay there.' },
+  { icon: SunriseIcon, title: 'Wake up clear', body: 'There is no hormone dose to wear off, so mornings start clear.' },
   { icon: NoHormoneIcon, title: 'Zero melatonin', body: 'Nothing that resets your body clock. Take it tonight, skip it tomorrow, no fuss.' },
 ]
 

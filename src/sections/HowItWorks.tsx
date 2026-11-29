@@ -1,6 +1,6 @@
 const STEPS = [
   { time: '9:30 pm', title: 'Take two gummies', body: 'Thirty minutes before bed, with or without food. Honey-chamomile flavor, no aftertaste.' },
-  { time: '10:00 pm', title: 'Let the day go quiet', body: 'Lights low, phone away. You feel loose and unhurried, not sedated.' },
+  { time: '10:00 pm', title: 'Let the day go quiet', body: 'Lights low, phone away. You feel loose and unhurried.' },
   { time: '7:00 am', title: 'Wake up clear', body: 'No fog to shake off. Give it a week of nights to settle into the routine.' },
 ]
 
